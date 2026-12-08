@@ -1370,3 +1370,11 @@ strong { font-weight: 600; color: var(--text); }
 #shop, #podcast { scroll-margin-top: 100px; }
 @media (max-width: 960px) { #shop, #podcast { scroll-margin-top: 80px; } }
 @media (max-width: 480px) { #shop, #podcast { scroll-margin-top: 72px; } }
+
+/* Nav with Shop link: keep it on one line on small laptops (961-1100px) */
+.nav-links-desktop .nav-link, .nav-title { white-space: nowrap; }
+@media (min-width: 961px) and (max-width: 1100px) {
+  .nav-inner { padding: 0 1.25rem; }
+  .nav-left { gap: 1.25rem; }
+  .nav-links-desktop, .nav-right { gap: 1.1rem; }
+}
