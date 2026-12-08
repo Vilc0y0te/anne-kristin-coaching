@@ -1361,3 +1361,12 @@ strong { font-weight: 600; color: var(--text); }
 .pkg-row .pkg-portrait-link .btn { padding: 0.6rem 1.2rem; font-size: 0.72rem; }
 .hero-split-content p.hero-name { font-family: var(--font-body, Inter, sans-serif); font-size: 0.85rem; letter-spacing: 0.18em; text-transform: uppercase; color: #D7957C; margin: 0 0 1.6rem; }
 @media (max-width: 768px) { .hero-split-content p.hero-name { font-size: 0.75rem; margin-bottom: 1.2rem; } }
+
+/* Homepage shop: Visual Wisdom workbook cover */
+.split-img.shop-cover { text-align: center; }
+.split-img.shop-cover a { display: inline-block; }
+.split-img.shop-cover img { width: 100%; max-width: 340px; height: auto; box-shadow: 0 12px 32px rgba(0,0,0,0.18); }
+@media (max-width: 768px) { .split-img.shop-cover img { max-width: 260px; } }
+#shop, #podcast { scroll-margin-top: 100px; }
+@media (max-width: 960px) { #shop, #podcast { scroll-margin-top: 80px; } }
+@media (max-width: 480px) { #shop, #podcast { scroll-margin-top: 72px; } }
